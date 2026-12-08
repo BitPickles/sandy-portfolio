@@ -48,13 +48,15 @@ const projects = [
     quote: '未来不是一个答案，而是一组等待验证的假设。', secondary: galleryImage('future.webp')
   },
   {
-    id: 'podcast', name: '翻译播客', english: 'CONVERSATIONS', category: 'AUDIO / WORDS', image: galleryImage('podcast.webp'),
+    id: 'podcast', name: '前沿译本', english: 'CONVERSATIONS', category: 'AUDIO / WORDS', image: galleryImage('frontier-podcast.jpg'),
+    previewImage: `${import.meta.env.BASE_URL}gallery-lite/frontier-podcast.webp`, status: '已上线',
     title: '让值得听见的想法，跨过语言。',
-    lead: '那些有价值的观点，有时藏在一段两三个小时的英文对话里。',
-    story: '我喜欢长对谈里缓慢展开的思考。科技、AI、投资，以及人如何做出艰难的选择，都是我感兴趣的话题。翻译播客想做的事情很简单：找到值得听的交流，让它们跨过语言的边界。',
-    detail: '重点不只是把英文换成中文，而是尽可能保留下观点的语境、前提、分歧，以及说话者真正想表达的意思。好的内容应该经得起回听。',
+    lead: '精选 AI、科技产业和投资领域的海外长访谈，做成适合中文听众收听的完整译配，已在小宇宙上线。',
+    story: '模型已经能做什么？算力会集中到谁手里？投资人又怎么判断一项新技术的机会？「前沿译本」去听研究者、创业者和投资人亲自谈，让值得听的交流跨过语言的边界。',
+    detail: '节目采用 AI 中文译配，保留不同说话人的声音特点，也尽可能保留观点的语境、前提、分歧，以及说话者真正想表达的意思。',
     steps: ['筛选信息密度真正足够的对谈。', '保留说话者的背景、立场与论点边界。', '围绕一个值得思考的问题，继续追查上下文。'],
-    quote: '好的对谈，会让你改变提问题的方式。', secondary: galleryImage('agi.webp')
+    quote: '好的对谈，会让你改变提问题的方式。',
+    link: 'https://www.xiaoyuzhoufm.com/podcast/6af2bb379509c9c63ae0ddc6', linkLabel: '在小宇宙收听',
   },
   {
     id: 'future', name: 'Future Atlas 未来志', english: 'FUTURE ATLAS', category: 'FUTURE / EDITORIAL', image: galleryImage('future.webp'),
@@ -72,7 +74,7 @@ const projects = [
     story: '会员社区是一个围绕加密市场、链上项目和真实投资思考建立的小范围交流空间。这里会有定期直播，也会讨论我正在研究什么、为什么改变想法，以及哪些问题还没有答案。',
     detail: '做内容很容易变成单向输出。但真正深入的讨论往往来自持续追问：一个项目值不值得关注？风险有没有被低估？我们是否在用过去的经验误读新的市场？',
     steps: ['定期直播，分享研究过程与市场观察。', '在小范围里把问题聊得更具体。', '欢迎不同意见，也欢迎改变主意。'],
-    quote: '观点不是用来供奉的，是用来碰撞的。', secondary: galleryImage('podcast.webp')
+    quote: '观点不是用来供奉的，是用来碰撞的。', secondary: galleryImage('frontier-podcast.jpg')
   },
   {
     id: 'about', name: '关于 3D', english: 'SANDY', category: 'ABOUT / LIFE', image: galleryImage('about.webp'),
@@ -87,7 +89,7 @@ const projects = [
 ].map((project, index) => ({
   ...project,
   number: String(index + 1).padStart(2, '0'),
-  previewImage: `${import.meta.env.BASE_URL}gallery-lite/${project.id}.webp`,
+  previewImage: project.previewImage || `${import.meta.env.BASE_URL}gallery-lite/${project.id}.webp`,
 }));
 const projectCount = String(projects.length).padStart(2, '0');
 
@@ -136,7 +138,7 @@ export function App() {
       <div className="detail-scroll" ref={detailRef} key={active.id}>
         <article className="case-study">
           <header className="case-heading">
-            <span className="case-index">{active.number} / {projectCount} — {active.category}</span>
+            <div className="case-meta"><span className="case-index">{active.number} / {projectCount} — {active.category}</span>{active.status && <span className="project-status">{active.status}</span>}</div>
             <h2>{active.name}</h2>
             <p className="case-lead">{active.lead}</p>
             {active.link && <a href={active.link} target="_blank" rel="noopener noreferrer" className="solid-link case-visit">{active.linkLabel} <span aria-hidden="true">↗</span></a>}

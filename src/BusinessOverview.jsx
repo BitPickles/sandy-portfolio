@@ -32,7 +32,7 @@ export function BusinessOverview({ projects, onOpen, onContact, xProfile, visibl
           <p className="overview-description">加密内容、市场研究、AI 与未来技术。</p>
 
           <div className="overview-feature" aria-live="polite">
-            <div className="overview-feature-mat" key={focusProject.id}>
+            <div className={`overview-feature-mat${focusProject.id === 'podcast' ? ' is-square-cover' : ''}`} key={focusProject.id}>
               <img src={focusProject.previewImage} alt={`${focusProject.name} 的项目封面`} />
             </div>
             <div className="overview-feature-caption"><span>{focusProject.number}</span><span>{focusProject.name}</span></div>
@@ -55,6 +55,7 @@ export function BusinessOverview({ projects, onOpen, onContact, xProfile, visibl
                   onClick={() => onOpen(id)}
                 >
                   <span className="overview-project-name">{project.name}</span>
+                  {project.status && <span className="project-status">{project.status}</span>}
                   <span className="overview-project-arrow" aria-hidden="true">↗</span>
                 </button>;
               })}
