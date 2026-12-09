@@ -4,7 +4,7 @@ import { useState } from 'react';
 const SECTIONS = [
   { id: 'business', number: '01', name: '业务', ids: ['channel', 'members'] },
   { id: 'research', number: '02', name: '研究', ids: ['research', 'mining'] },
-  { id: 'future', number: '03', name: '探索', ids: ['future', 'agi', 'podcast'] },
+  { id: 'future', number: '03', name: '探索', ids: ['agi', 'podcast'] },
 ];
 
 export function BusinessOverview({ projects, onOpen, onContact, xProfile, visible, introPlaying }) {

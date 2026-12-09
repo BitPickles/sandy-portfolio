@@ -54,10 +54,14 @@ test('mobile begins with the first work and has all eight covers across the fiel
   assert.equal(seen.size, 8);
 });
 
-test('cinematic intro ends with the eighth card after 2.7 seconds, without a separate hold', () => {
+test('cinematic intro ends with the final card after 2.7 seconds for seven or eight projects', () => {
   assert.equal(FLIGHT_PATHS.length, 8);
   assert.equal(INTRO_DURATION_MS, 2700);
   assert.equal(flightDelayAt(0), 0);
   assert.equal(flightDelayAt(7) + FLIGHT_DURATION_MS, INTRO_DURATION_MS);
   assert.equal(new Set(FLIGHT_PATHS.map((path) => path.join(','))).size, 8);
+  for (const projectCount of [7, 8]) {
+    assert.equal(flightDelayAt(0, projectCount), 0);
+    assert.equal(flightDelayAt(projectCount - 1, projectCount) + FLIGHT_DURATION_MS, INTRO_DURATION_MS);
+  }
 });

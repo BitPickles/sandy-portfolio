@@ -13,7 +13,7 @@ export const FLIGHT_PATHS = [
   [88, -30, 6, 8, -87, 24, 10, -8],
 ];
 
-export function flightDelayAt(index) {
+export function flightDelayAt(index, projectCount = FLIGHT_PATHS.length) {
   const lastStart = INTRO_DURATION_MS - FLIGHT_DURATION_MS;
-  return Math.round(index * lastStart / (FLIGHT_PATHS.length - 1));
+  return Math.round(index * lastStart / Math.max(1, projectCount - 1));
 }

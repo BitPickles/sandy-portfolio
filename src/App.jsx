@@ -45,7 +45,7 @@ const projects = [
     story: 'AGI 是我长期追踪的重要命题之一。人们既兴奋，又焦虑；有人认为突破已经近在眼前，也有人提醒我们，模型的能力与真正通用的智能还有距离。',
     detail: '我希望把各种预测重新放到同一张地图上：谁说过什么，为什么这么说，哪些证据支持，哪些约束没有解决。不是替读者决定未来，而是让每个人自己看清逻辑链。',
     steps: ['搜集研究者、企业领导者和重要实验室的原话。', '区分能力演示、可复制的技术进步与商业落地。', '追踪时间预测的变化，以及变化背后的新证据。'],
-    quote: '未来不是一个答案，而是一组等待验证的假设。', secondary: galleryImage('future.webp')
+    quote: '未来不是一个答案，而是一组等待验证的假设。'
   },
   {
     id: 'podcast', name: '前沿译本', english: 'CONVERSATIONS', category: 'AUDIO / WORDS', image: galleryImage('frontier-podcast.jpg'),
@@ -57,15 +57,6 @@ const projects = [
     steps: ['筛选信息密度真正足够的对谈。', '保留说话者的背景、立场与论点边界。', '围绕一个值得思考的问题，继续追查上下文。'],
     quote: '好的对谈，会让你改变提问题的方式。',
     link: 'https://www.xiaoyuzhoufm.com/podcast/6af2bb379509c9c63ae0ddc6', linkLabel: '在小宇宙收听',
-  },
-  {
-    id: 'future', name: 'Future Atlas 未来志', english: 'FUTURE ATLAS', category: 'FUTURE / EDITORIAL', image: galleryImage('future.webp'),
-    title: '给尚未到来的世界，画一张地图。',
-    lead: '一座关于未来的私人展览馆：AGI、太空算力、可控核聚变与具身智能。',
-    story: 'Future Atlas 是我正在制作的未来学项目。它连接重要人物对于 AI、能源、太空和机器人技术的观点，并把不同预测放到同一条时间轴上。',
-    detail: '比大胆预测更重要的是结构：这个判断建立在什么技术假设上？哪些事件能够验证？哪些现实条件可能阻碍？我希望它成为一张不断更新的未来地图，而不是另一份转瞬即逝的科技新闻。',
-    steps: ['以未来议题为入口，连接人物与技术。', '把大胆的观点与一手来源并排展示。', '保留分歧、时间线，以及尚未解决的难题。'],
-    quote: '不是预测明天，而是理解明天为什么可能发生。', secondary: galleryImage('agi.webp')
   },
   {
     id: 'members', name: '会员社区', english: 'INNER CIRCLE', category: 'COMMUNITY / LIVE', image: galleryImage('members.webp'),

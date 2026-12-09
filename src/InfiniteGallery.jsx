@@ -191,7 +191,7 @@ export function InfiniteGallery({ projects, onOpen, visible, dismissed, introPla
       <div className="infinite-field" ref={fieldRef}>
       {ROWS.flatMap((row) => COLUMNS.map((column) => {
         const index = projectIndexAt(row, column, layout.mobile);
-        const project = projects[index];
+        const project = projects[index % projects.length];
         const centralTile = row >= 0 && row < GALLERY_TILE_ROWS && column >= -1 && column < GALLERY_TILE_COLUMNS - 1;
         const nearViewport = Math.abs(row) <= 2 && Math.abs(column) <= 2;
         return <button

@@ -39,7 +39,7 @@ export function GalleryIntro({ projects, onFinish }) {
         key={project.id}
         className={`intro-fly-card art-${project.id}`}
         style={{
-          '--fly-delay': `${flightDelayAt(index)}ms`,
+          '--fly-delay': `${flightDelayAt(index, projects.length)}ms`,
           '--fly-duration': `${FLIGHT_DURATION_MS}ms`,
           '--fly-from-x': `${fromX}vw`,
           '--fly-from-y': `${fromY}vh`,
