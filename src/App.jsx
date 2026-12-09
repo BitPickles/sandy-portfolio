@@ -39,15 +39,6 @@ const projects = [
     link: 'https://shenmezhidewa.com', linkLabel: '前往会员登录',
   },
   {
-    id: 'agi', name: 'AGI / 通用人工智能', english: 'AGI', category: 'FUTURE / IDEAS', image: galleryImage('agi.webp'),
-    title: '当机器开始真正理解世界。',
-    lead: '关于 AGI 何时到来、它能改变什么，以及我们该如何理解那些相互矛盾的预测。',
-    story: 'AGI 是我长期追踪的重要命题之一。人们既兴奋，又焦虑；有人认为突破已经近在眼前，也有人提醒我们，模型的能力与真正通用的智能还有距离。',
-    detail: '我希望把各种预测重新放到同一张地图上：谁说过什么，为什么这么说，哪些证据支持，哪些约束没有解决。不是替读者决定未来，而是让每个人自己看清逻辑链。',
-    steps: ['搜集研究者、企业领导者和重要实验室的原话。', '区分能力演示、可复制的技术进步与商业落地。', '追踪时间预测的变化，以及变化背后的新证据。'],
-    quote: '未来不是一个答案，而是一组等待验证的假设。'
-  },
-  {
     id: 'podcast', name: '前沿译本', english: 'CONVERSATIONS', category: 'AUDIO / WORDS', image: galleryImage('frontier-podcast.jpg'),
     previewImage: `${import.meta.env.BASE_URL}gallery-lite/frontier-podcast.webp`, status: '已上线',
     title: '让值得听见的想法，跨过语言。',

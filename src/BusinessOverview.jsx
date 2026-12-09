@@ -4,7 +4,7 @@ import { useState } from 'react';
 const SECTIONS = [
   { id: 'business', number: '01', name: '业务', ids: ['channel', 'members'] },
   { id: 'research', number: '02', name: '研究', ids: ['research', 'mining'] },
-  { id: 'future', number: '03', name: '探索', ids: ['agi', 'podcast'] },
+  { id: 'future', number: '03', name: '探索', ids: ['podcast'] },
 ];
 
 export function BusinessOverview({ projects, onOpen, onContact, xProfile, visible, introPlaying }) {
@@ -29,7 +29,7 @@ export function BusinessOverview({ projects, onOpen, onContact, xProfile, visibl
       <div className="overview-columns">
         <div className="overview-story">
           <h2>我在做的事，<br/><em>都在这里。</em></h2>
-          <p className="overview-description">加密内容、市场研究、AI 与未来技术。</p>
+          <p className="overview-description">加密内容、市场研究与海外播客译配。</p>
 
           <div className="overview-feature" aria-live="polite">
             <div className={`overview-feature-mat${focusProject.id === 'podcast' ? ' is-square-cover' : ''}`} key={focusProject.id}>
